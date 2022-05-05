@@ -1,9 +1,3 @@
-# Quartz Tutorial
-
-> http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/
-
-<br/>
-
 ## Lesson 1: Using Quartz
 
 Before you can use the scheduler, it needs to be instantiated (who’d have guessed?). To do this, you use a SchedulerFactory. Some users of Quartz may keep an instance of a factory in a JNDI store, others may find it just as easy (or easier) to instantiate and use a factory instance directly (such as in the example below).
